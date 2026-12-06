@@ -1,8 +1,1 @@
-GrokiPedia-Security-Auditor-v2.3.1/
-├── verify.sh                       # Integrity verification script
-├── config/
-│   ├── framework-v2.3.1.yaml      # Framework configuration
-│   └── domains-trust-v2.4.yaml    # 42 trusted / 14 flagged domains
-├── config.yaml                     # Main configuration file
-├── README.md                       # Documentation
-└── checksums.txt                   # Self-verifying SHA256 list
+See [README.md](README.md) for the project overview, integrity check, and security references.
